@@ -110,7 +110,6 @@ Polytechnic University of the Bicentenary
 ## 📫 Contact Me
 
 📧 Email: jesus.ramirez.bocanegra@gmail.com  
-📱 Phone: +52 729 691 7793  
 🌐 Portfolio: https://jesusramirezb.github.io/
 
 ---
